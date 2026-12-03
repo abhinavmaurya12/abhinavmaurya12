@@ -4,11 +4,11 @@
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&height=55&lines=☕+Java+Full+Stack+Developer;⚡+Frontend+%26+Backend+Engineer;💻+JavaScript+%7C+PHP+%7C+Java+Developer;🚀+Building+Modern+Digital+Experiences;✨+Code+•+Create+•+Innovate+•+Repeat" alt="Typing SVG"/>
 
-</div>
+</div> -->
 
 <br/>
 
